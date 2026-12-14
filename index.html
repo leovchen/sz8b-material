@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="d8a">
+<meta name="build" content="d8b">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#f4f1e8">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2213%22%20fill%3D%22%232f5a44%22/%3E%3Cpath%20d%3D%22M32%2018v28%22%20stroke%3D%22%23fff%22%20stroke-width%3D%223.4%22%20stroke-linecap%3D%22round%22%20opacity%3D%22.55%22/%3E%3Cpath%20d%3D%22M14%2017c6-2.6%2012-2.6%2018%200v29c-6-2.6-12-2.6-18%200V17z%22%20fill%3D%22%23fff%22%20opacity%3D%22.96%22/%3E%3Cpath%20d%3D%22M50%2017c-6-2.6-12-2.6-18%200v29c6-2.6%2012-2.6%2018%200V17z%22%20fill%3D%22%23fff%22%20opacity%3D%22.82%22/%3E%3Cpath%20d%3D%22M19%2024h8M19%2030h8M37%2024h8M37%2030h8%22%20stroke%3D%22%232f5a44%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22%20opacity%3D%22.65%22/%3E%3C/svg%3E">
@@ -15,7 +15,7 @@
    HTML / 入口脚本留同源，避免 jsDelivr 旧缓存命中不含本逻辑的旧版。 */
 window.__CDN_BASE="https://fastly.jsdelivr.net/gh/leovchen/sz8b-material@main/";
 window.__IMG_BASE="https://gcore.jsdelivr.net/gh/leovchen/sz8b-material@main/";
-window.__VDATA="d8a";
+window.__VDATA="d8b";
 window.cdnUrl=function(rel){
   if(location.protocol==="https:"&&window.__CDN_BASE&&/^data\//.test(rel))
     return window.__CDN_BASE+rel+(rel.indexOf("?")<0?"?v="+window.__VDATA:"");
@@ -1558,14 +1558,14 @@ body,.mcard,.mstem,.mat .mtext,.sub .stx,.qans .qt,.mexp .eb,
         <span class="tg out">材料题</span><span class="tg out">辨析题</span><span class="tg out">建议做法</span>
       </div>
       <h1><span class="ln"><span class="nw">深圳八上道法真题</span><em>材料问答题库</em></span></h1>
-      <p class="sub" id="heroSub">以 <b>深圳各区统考与名校校卷</b> 为主（234 组），共覆盖 <b>2021-2022—2026-2027</b> 学年的<b>全部非选择题</b>：材料题、辨析题按单元、课时、考点逐题练习，材料、配图、表格完整呈现，参考答案与逐问解析一问不漏；覆盖统编版 4 单元全部 <b>12 课 28 考点</b>。</p>
+      <p class="sub" id="heroSub">以 <b>深圳各区统考与名校校卷</b> 为主（237 组），共覆盖 <b>2021-2022—2026-2027</b> 学年的<b>全部非选择题</b>：材料题、辨析题按单元、课时、考点逐题练习，材料、配图、表格完整呈现，参考答案与逐问解析一问不漏；覆盖统编版 4 单元全部 <b>12 课 28 考点</b>。</p>
       <div class="cta">
         <button class="btn pri" onclick="startSeq()">全题库顺序刷题</button>
         <button class="btn gho" onclick="startRandom()">随机练习</button>
         <button class="btn gho" onclick="go('points')">按考点练习</button>
         <button class="btn gho" onclick="go('handbook')">满分答题手册</button>
       </div>
-      <div class="stats" id="heroStats"><div class="st"><div class="n">234<small>组</small></div><div class="l">材料题</div></div><div class="st"><div class="n">602<small>问</small></div><div class="l">非选择题设问</div></div><div class="st"><div class="n">106<small>套</small></div><div class="l">独立试卷</div></div><div class="st"><div class="n">12<small>课</small></div><div class="l">真题覆盖</div></div></div>
+      <div class="stats" id="heroStats"><div class="st"><div class="n">237<small>组</small></div><div class="l">材料题</div></div><div class="st"><div class="n">608<small>问</small></div><div class="l">非选择题设问</div></div><div class="st"><div class="n">107<small>套</small></div><div class="l">独立试卷</div></div><div class="st"><div class="n">12<small>课</small></div><div class="l">真题覆盖</div></div></div>
     </div>
     <div class="cw">
       <img id="coverImg" alt="统编版《道德与法治》八年级上册封面"
@@ -1593,14 +1593,14 @@ body,.mcard,.mstem,.mat .mtext,.sub .stx,.qans .qt,.mexp .eb,
         <span class="ser">02</span><span class="idx">快速自测</span>
         <h3>随机练习</h3>
         <p>全库随机抽一组材料题，练完可继续下一组，保持考前手感。</p>
-        <div class="mt"><i>全库随机</i><i id="m2n">234 组</i></div>
+        <div class="mt"><i>全库随机</i><i id="m2n">237 组</i></div>
         <span class="go">开始练习 →</span>
       </button>
       <button class="mode" onclick="startHot()">
         <span class="ser">03</span><span class="idx">考前冲刺</span>
         <h3>高频冲刺</h3>
         <p>只练考得最多的考点，把必考内容先拿稳。</p>
-        <div class="mt"><i>TOP 10 考点</i><i id="m3q">234 组</i></div>
+        <div class="mt"><i>TOP 10 考点</i><i id="m3q">237 组</i></div>
         <span class="go">开始练习 →</span>
       </button>
       <button class="mode" onclick="startStage('期末')">
@@ -1621,7 +1621,7 @@ body,.mcard,.mstem,.mat .mtext,.sub .stx,.qans .qt,.mexp .eb,
         <span class="ser">07</span><span class="idx">系统复习</span>
         <h3>全库顺序刷题</h3>
         <p>按真题实际出现的课时，单元 → 课时 → 考点一路刷到底。</p>
-        <div class="mt"><i id="m6n">234 组</i><i>可中断续做</i></div>
+        <div class="mt"><i id="m6n">237 组</i><i>可中断续做</i></div>
         <span class="go">开始练习 →</span>
       </button>
       <button class="mode" onclick="openMarkPage()">
@@ -1670,7 +1670,7 @@ body,.mcard,.mstem,.mat .mtext,.sub .stx,.qans .qt,.mexp .eb,
   </div>
 
   <footer>
-    <b>数据来源</b>：用户本地真题集（2020—2027 学年），覆盖深圳多个区统考卷与 50+ 所学校校卷，共 111 套八上道法期末／期中／月考及省内外参照卷，合计 234 组材料题、602 个小问。<br>
+    <b>数据来源</b>：用户本地真题集（2020—2027 学年），覆盖深圳多个区统考卷与 50+ 所学校校卷，共 111 套八上道法期末／期中／月考及省内外参照卷，合计 237 组材料题、608 个小问。<br>
     <b>说明</b>：材料、设问、参考答案与解析均取自原卷解析版，未改写；原卷未附答案的如实标注。<br>
     <b>使用</b>：练习进度、自评与待复习标记保存在本机浏览器，离线可用；清除浏览器数据会重置。
   </footer>
@@ -2002,7 +2002,7 @@ body,.mcard,.mstem,.mat .mtext,.sub .stx,.qans .qt,.mexp .eb,
 
 <div class="tip"><b>最后 5 分钟做什么</b>：不写新内容，只做三件事——检查是否漏问（几个问号就要几段答案）、检查主体是否写对（青少年／国家）、检查每问是否分条。这三项检查平均能补回 2—3 分。</div>
 </div><div class="hbch" id="hbch-10"><h3><span class="no">第10章</span>全册高频考点速览</h3>
-<p class="lead">下表是本库 602 个设问按课次统计的命题热点，考前最后一遍就看这张表。</p>
+<p class="lead">下表是本库 608 个设问按课次统计的命题热点，考前最后一遍就看这张表。</p>
 
 <h4>按课次的核心结论</h4>
 <table>
@@ -2037,13 +2037,13 @@ body,.mcard,.mstem,.mat .mtext,.sub .stx,.qans .qt,.mexp .eb,
 </div>
 
 <!-- 首屏只加载 11KB 聚合数据；题库分片与手册正文按需拉取 -->
-<script>window.MMETA={"total":234,"subs":602,"papers":106,"points":29,"chunks":20,"chunkSize":12,"years":["2020-2021","2021-2022","2022-2023","2023-2024","2024-2025","2025-2026","2026-2027"],"stages":["月考","期中","期末"],"withImg":84,"withTable":93,"local":234,"extGroups":0,"extCities":0,"lessons":12};</script>
-<script src="data/mlesson.js?v=d8a"></script>
-<script src="data/magg.js?v=d8a"></script>
+<script>window.MMETA={"total":237,"subs":608,"papers":107,"points":29,"chunks":20,"chunkSize":12,"years":["2020-2021","2021-2022","2022-2023","2023-2024","2024-2025","2025-2026","2026-2027"],"stages":["月考","期中","期末"],"withImg":81,"withTable":93,"local":237,"extGroups":0,"extCities":0,"lessons":12};</script>
+<script src="data/mlesson.js?v=d8b"></script>
+<script src="data/magg.js?v=d8b"></script>
 <!-- 索引 22KB gz：与 app.js 并行下载，首页渲染不依赖它，
      但用户点列表/练习时通常已就绪，省掉一次往返 -->
-<script defer src="data/mindex.js?v=d8a"></script>
-<script src="app.js?v=d8a"></script>
+<script defer src="data/mindex.js?v=d8b"></script>
+<script src="app.js?v=d8b"></script>
 
 <!-- 题库载入遮罩 -->
 <div class="loading" id="loading">
