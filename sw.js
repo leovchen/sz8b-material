@@ -5,7 +5,7 @@
      · 同源页面导航 → 网络优先，失败回退缓存
      · 同源带版本资源（数据/脚本/图）→ 缓存优先（同版本内容不变）
    缓存名带站点前缀，避免与选择题站（同为 GitHub Pages 子路径）互删。 */
-const BUILD = 'd8d';
+const BUILD = 'd8e';
 const PREFIX = 'sz8b-material-';
 const IMG_HOSTS = ['gcore.jsdelivr.net'];
 
