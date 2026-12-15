@@ -21,7 +21,7 @@ var esc=function(s){
 };
 var ALL=[];
 var META=window.MMETA||{total:0,subs:0,chunks:0};
-var MVER='d8b';   /* 数据片版本：更新题目后改这里，强制绕过旧缓存 */
+var MVER='d8c';   /* 数据片版本：更新题目后改这里，强制绕过旧缓存 */
 var ML=window.MLESSON||{lessonNames:{},unitNames:{},lessons:{},points:{},units:{},l2u:{}};
 var MG=window.MAGG||{};
 var LS='sz8b_mat', LSS='sz8b_mat_sess', LSR='sz8b_mat_res';
@@ -1049,6 +1049,38 @@ function renderQ(){
   });
   window.scrollTo(0,0);
   persistSess();
+  warmNextQImgs();
+}
+/* 预热下一题（及再下一题）的图片：一次只渲染一题，点「下一题」时图已在缓存里 */
+function warmNextQImgs(){
+  try{
+    var nxt=(QZ.list||[]).slice(QZ.i+1,QZ.i+3);
+    if(!nxt.length) return;
+    var seen={},todo=[];
+    function add(u){
+      if(!u||seen[u]) return; seen[u]=1;
+      var rel=u.replace(/^https?:\/\/[^/]+\/+gh\/[^/]+\/[^/]+\/*/,'');
+      if(rel.indexOf('images/')!==0) rel='images/'+rel.split('/').pop();
+      var full=(window.imgUrl?window.imgUrl(rel):rel);
+      if(todo.length<8 || nxt.length===1) todo.push(full);
+    }
+    nxt.forEach(function(it){
+      var q=it;
+      if(q.__slim || (!q.mats && !q.subs && !q.ans)){
+        var f=ALL.filter(function(r){return r.id===q.id;})[0];
+        if(f && f.mats!==undefined) q=f;
+      }
+      (q.mats||[]).forEach(function(mt){ (mt.imgs||[]).forEach(add); });
+      (q.tables||[]).forEach(function(t){
+        var re=/<img[^>]*src="([^"]+)"/g,mm;
+        while((mm=re.exec(String(t))) ) add(mm[1]);
+      });
+      (q.imgs||[]).forEach(add);
+    });
+    todo.slice(0,8).forEach(function(u){
+      var im=new Image(); im.decoding='async'; im.src=u;
+    });
+  }catch(e){}
 }
 
 function revealAns(id,silent){
